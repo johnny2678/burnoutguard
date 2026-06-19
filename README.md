@@ -154,13 +154,13 @@ a person and help.
 ```bash
 # Claude Code
 mkdir -p ~/.claude/skills
-git clone https://github.com/<you>/burnout-guard ~/.claude/skills/burnout-guard
+git clone https://github.com/ajaykumar127/burnout-guard ~/.claude/skills/burnout-guard
 
 # Claude.ai / Desktop: download burnout-guard.skill from Releases,
 # upload via Settings → Capabilities → Skills
 
 # Pi coding agent (v6+)
-git clone https://github.com/<you>/burnout-guard ~/Projects/burnout-guard
+git clone https://github.com/ajaykumar127/burnout-guard ~/Projects/burnout-guard
 ~/Projects/burnout-guard/integrations/pi/install.sh
 # then run /reload inside a Pi session
 ```
